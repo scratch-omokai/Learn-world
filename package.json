@@ -1,0 +1,15 @@
+{
+  "name": "sekai-hakken-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "国旗・国名・地図で学ぶ、GitHub Pages対応の国クイズゲーム",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
